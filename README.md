@@ -66,7 +66,7 @@
 
 Agentic Receipts, a product of Ingenious AI, provides cryptographically signed, hash‑chained receipt records for AI agents before they execute transactions. It offers free and paid plans, enabling operators to generate verifiable authorization logs, export dispute packs, and maintain tamper‑evident ledgers for compliance and liability purposes.
 
-**Areas:** Company · AI · Receipts · Authorization · Ledger
+**Areas:** Company · Artificial Intelligence · Receipts · Authorization · Ledger
 
 ## Agentic Receipts (Ingenious AI) on APIs.io
 
@@ -79,6 +79,12 @@ Everything profiled for Agentic Receipts (Ingenious AI) is published on APIs.io 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [agentic-receipts-getingeniousai-com-mcp.yml](https://apis.io/servers/agentic-receipts-getingeniousai-com/agentic-receipts-getingeniousai-com-mcp-yml/)
 
 #### Agentic access (1)
 
@@ -125,25 +131,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.6** — developing · rubric 0.27.0 · scored 2026-11-18
+**Kin Score 33.4** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 76.8 |
 | Contract quality | 6.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 10.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 73.2 |
+| Access clarity | 61.7 |
 
-**Agent readiness 12.8** — agent-aware
+**Agent readiness 4.9** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
@@ -162,6 +168,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
