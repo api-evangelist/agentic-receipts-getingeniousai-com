@@ -64,27 +64,23 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Agentic Receipts, a product of Ingenious AI, provides cryptographically signed, hash‑chained receipt records for AI agents before they execute transactions. It offers free and paid plans, enabling operators to generate verifiable authorization logs, export dispute packs, and maintain tamper‑evident ledgers for compliance and liability purposes.
+Agentic Receipts by Ingenious AI records pre‑transaction authorization for AI agents, capturing who approved what, which agent version, operator identity, time, amount, and declared scope. These records are sealed into a SHA‑256 hash‑chained ledger and can be exported as JSON for systems or printable HTML for humans, providing verifiable audit trails before any money moves. The service offers free and paid plans for operators needing compliant, tamper‑evident logs and dispute packs.
 
-**Areas:** Company · Artificial Intelligence · Receipts · Authorization · Ledger
+**Areas:** Company · AI · Receipts · Authorization · Ledger
 
 ## Agentic Receipts (Ingenious AI) on APIs.io
 
 Everything profiled for Agentic Receipts (Ingenious AI) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agentic-receipts-getingeniousai-com/](https://apis.io/providers/agentic-receipts-getingeniousai-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (3)
 
-- [Agentic Receipts API](https://apis.io/apis/agentic-receipts-getingeniousai-com/agentic-receipts-api/) — API for generating and retrieving cryptographically signed receipt records.
+- [Agentic Receipts (Ingenious AI) Health API](https://apis.io/apis/agentic-receipts-getingeniousai-com/agentic-receipts-getingeniousai-com-health-api/) — The Health API from Agentic Receipts (Ingenious AI) — 1 operation(s) for health.
+- [Agentic Receipts (Ingenious AI) Receipts API](https://apis.io/apis/agentic-receipts-getingeniousai-com/agentic-receipts-getingeniousai-com-receipts-api/) — The Receipts API from Agentic Receipts (Ingenious AI) — 5 operation(s) for receipts.
+- [Agentic Receipts (Ingenious AI) Usage API](https://apis.io/apis/agentic-receipts-getingeniousai-com/agentic-receipts-getingeniousai-com-usage-api/) — The Usage API from Agentic Receipts (Ingenious AI) — 1 operation(s) for usage.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### MCP servers (1)
-
-Model Context Protocol servers that expose the API to agents.
-
-- [agentic-receipts-getingeniousai-com-mcp.yml](https://apis.io/servers/agentic-receipts-getingeniousai-com/agentic-receipts-getingeniousai-com-mcp-yml/)
 
 #### Agentic access (1)
 
@@ -131,32 +127,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 33.4** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 50.5** — developing · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 76.8 |
-| Contract quality | 6.7 |
-| Contract governance | 22.0 |
+| Contract quality | 44.6 |
+| Contract governance | 79.1 |
 | Operational transparency | 9.5 |
-| Developer ergonomics | 33.3 |
-| Access clarity | 61.7 |
+| Developer ergonomics | 39.8 |
+| Access clarity | 59.1 |
 
-**Agent readiness 4.9** — human-only
+**Agent readiness 35.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | derived (partial credit) |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -166,11 +162,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
